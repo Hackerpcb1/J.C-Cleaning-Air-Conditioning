@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard administrativo de J.C Cleaning & Air Conditioning." />
+  <title>Admin Dashboard | J.C Cleaning & Air Conditioning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="admin-app">
+    <section class="login-screen" id="loginScreen">
+      <div class="login-bg-orb login-bg-orb--one"></div>
+      <div class="login-bg-orb login-bg-orb--two"></div>
+
+      <div class="login-card glass-card">
+        <div class="login-brand">
+          <div class="brand-mark">J.C</div>
+          <div>
+            <p class="eyebrow">Acceso seguro</p>
+            <h1>Cleaning & Air Conditioning</h1>
+          </div>
+        </div>
+
+        <div class="login-copy">
+          <h2>Panel administrativo</h2>
+          <p>Gestiona solicitudes, agenda, servicios, testimonios y configuración del negocio desde un solo lugar.</p>
+        </div>
+
+        <form id="loginForm" class="login-form" novalidate>
+          <label for="loginUsername">Usuario</label>
+          <input id="loginUsername" name="username" type="text" placeholder="admin" autocomplete="username" required />
+
+          <label for="loginPassword">Contraseña</label>
+          <div class="password-field">
+            <input id="loginPassword" name="password" type="password" placeholder="Escribe tu contraseña" autocomplete="current-password" required />
+            <button type="button" class="password-toggle" id="togglePassword" aria-label="Mostrar u ocultar contraseña">
+              Mostrar
+            </button>
+          </div>
+
+          <p class="form-message error-message" id="loginError"></p>
+
+          <div class="login-actions">
+            <button type="submit" class="btn btn-primary btn-block">Entrar al panel</button>
+            <a href="index.html" class="btn btn-ghost btn-block">Regresar a la página principal</a>
+          </div>
+        </form>
+
+        <div class="login-foot">
+          <span>Credenciales temporales</span>
+          <strong>admin / jcadmin2026</strong>
+        </div>
+      </div>
+    </section>
+
+    <div class="dashboard-shell hidden" id="dashboardShell">
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar glass-dark" id="sidebar">
+        <div class="sidebar-top">
+          <div class="sidebar-brand">
+            <div class="brand-mark brand-mark--sm">J.C</div>
+            <div>
+              <p class="eyebrow eyebrow--light">Dashboard</p>
+              <h2>Cleaning & Air Conditioning</h2>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn sidebar-close" id="sidebarClose" aria-label="Cerrar menú">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebarNav">
+          <div class="sidebar-group">
+            <p class="sidebar-group-title">General</p>
+            <button type="button" class="sidebar-link active" data-section="dashboard">
+              <span>Dashboard</span>
+              <span class="sidebar-badge" id="sidebarDashboardBadge">Live</span>
+            </button>
+          </div>
+
+          <div class="sidebar-group">
+            <p class="sidebar-group-title">Operación</p>
+            <button type="button" class="sidebar-link" data-section="solicitudes">
+              <span>Solicitudes</span>
+              <span class="sidebar-badge" id="sidebarRequestsBadge">0</span>
+            </button>
+            <button type="button" class="sidebar-link" data-section="calendario">
+              <span>Calendario</span>
+              <span class="sidebar-badge" id="sidebarCalendarBadge">0</span>
+            </button>
+            <button type="button" class="sidebar-link" data-section="servicios">Servicios</button>
+          </div>
+
+          <div class="sidebar-group">
+            <p class="sidebar-group-title">Contenido</p>
+            <button type="button" class="sidebar-link" data-section="antes-despues">Antes y Después</button>
+            <button type="button" class="sidebar-link" data-section="testimonios">Testimonios</button>
+          </div>
+
+          <div class="sidebar-group">
+            <p class="sidebar-group-title">Sistema</p>
+            <button type="button" class="sidebar-link" data-section="configuracion">Configuración</button>
+            <a href="index.html" class="sidebar-link">
+              <span>Regresar a la página</span>
+            </a>
+            <button type="button" class="sidebar-link sidebar-link--danger" id="logoutBtn">Cerrar sesión</button>
+          </div>
+        </nav>
+
+        <div class="sidebar-card">
+          <p class="sidebar-card-label">Admin activo</p>
+          <strong id="adminNameLabel">admin</strong>
+          <span class="sidebar-card-meta">Sesión guardada localmente</span>
+        </div>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" class="icon-btn hamburger-btn" id="sidebarToggle" aria-label="Abrir menú">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <div>
+              <p class="eyebrow">Panel administrativo</p>
+              <h1 id="sectionTitle">Dashboard</h1>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <nav class="header-shortcuts" id="headerShortcuts">
+              <button type="button" class="header-shortcut active" data-section="dashboard">Dashboard</button>
+              <button type="button" class="header-shortcut" data-section="solicitudes">Solicitudes</button>
+              <button type="button" class="header-shortcut" data-section="calendario">Calendario</button>
+              <button type="button" class="header-shortcut" data-section="servicios">Servicios</button>
+              <button type="button" class="header-shortcut" data-section="configuracion">Configuración</button>
+            </nav>
+            <label class="search-bar">
+              <span>Buscar</span>
+              <input type="search" id="globalSearch" placeholder="Buscar cliente, pueblo o servicio..." />
+            </label>
+            <button type="button" class="btn btn-primary" id="openRequestModalBtn">Nueva solicitud</button>
+            <button type="button" class="icon-chip" aria-label="Notificaciones">
+              <strong id="notificationCount">3</strong>
+            </button>
+            <div class="profile-chip">
+              <div class="profile-avatar">A</div>
+              <div>
+                <strong>Admin</strong>
+                <span>Control total</span>
+              </div>
+            </div>
+            <div class="header-more-wrap">
+              <button type="button" class="icon-btn hamburger-btn" id="headerMoreToggle" aria-label="Más opciones">
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+              <div class="header-more-menu hidden" id="headerMoreMenu">
+                <button type="button" class="header-more-item" data-section="antes-despues">Antes y Después</button>
+                <button type="button" class="header-more-item" data-section="testimonios">Testimonios</button>
+                <button type="button" class="header-more-item" id="themeToggleBtn">Modo oscuro</button>
+                <a href="index.html" class="header-more-item">Regresar a la página</a>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <section class="panel-section active" id="section-dashboard">
+          <div class="stats-grid" id="statsGrid"></div>
+
+          <div class="executive-grid">
+            <article class="panel-card glass-card executive-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Resumen operativo</p>
+                  <h3>Estado del negocio</h3>
+                </div>
+                <span class="panel-tag">Actualizado</span>
+              </div>
+              <div class="executive-metrics" id="executiveMetrics"></div>
+            </article>
+
+            <article class="panel-card glass-card executive-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Acciones rápidas</p>
+                  <h3>Atajos de administración</h3>
+                </div>
+              </div>
+              <div class="quick-actions-grid">
+                <button type="button" class="quick-action-btn" data-quick-action="new-request">Nueva solicitud</button>
+                <button type="button" class="quick-action-btn" data-quick-action="go-calendar">Ver calendario</button>
+                <button type="button" class="quick-action-btn" data-quick-action="go-services">Gestionar servicios</button>
+                <button type="button" class="quick-action-btn" data-quick-action="restore-demo">Restaurar demo</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel-card chart-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Rendimiento</p>
+                  <h3>Solicitudes por servicio</h3>
+                </div>
+                <span class="panel-tag">Simulado en vivo</span>
+              </div>
+              <div class="chart-bars" id="serviceChart"></div>
+            </article>
+
+            <article class="panel-card activity-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Actividad</p>
+                  <h3>Reciente</h3>
+                </div>
+              </div>
+              <div class="activity-list" id="activityList"></div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid dashboard-grid--bottom dashboard-grid--analytics">
+            <article class="panel-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Tendencia</p>
+                  <h3>Solicitudes por día</h3>
+                </div>
+                <span class="panel-tag">Lineal</span>
+              </div>
+              <div class="line-chart-card">
+                <svg viewBox="0 0 360 180" class="line-chart-svg" id="lineChartSvg" aria-label="Gráfica lineal de solicitudes"></svg>
+                <div class="chart-x-labels" id="lineChartLabels"></div>
+              </div>
+            </article>
+
+            <article class="panel-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Comparativa</p>
+                  <h3>Puntos por servicio</h3>
+                </div>
+                <span class="panel-tag">Puntos</span>
+              </div>
+              <div class="scatter-chart-card">
+                <div class="scatter-chart-grid" id="scatterChartGrid"></div>
+                <div class="scatter-legend" id="scatterLegend"></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid dashboard-grid--bottom">
+            <article class="panel-card summary-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Servicios top</p>
+                  <h3>Más solicitados</h3>
+                </div>
+              </div>
+              <div class="service-rank-list" id="serviceRanking"></div>
+            </article>
+
+            <article class="panel-card summary-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Clientes</p>
+                  <h3>Recientes</h3>
+                </div>
+              </div>
+              <div class="recent-clients-list" id="recentClients"></div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid dashboard-grid--bottom">
+            <article class="panel-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Visual de estados</p>
+                  <h3>Distribución de solicitudes</h3>
+                </div>
+              </div>
+              <div class="status-visual-board" id="statusVisualBoard"></div>
+            </article>
+
+            <article class="panel-card glass-card">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Próximas citas</p>
+                  <h3>Agenda inmediata</h3>
+                </div>
+              </div>
+              <div class="upcoming-appointments" id="upcomingAppointments"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-solicitudes">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Gestión</p>
+                <h3>Solicitudes</h3>
+              </div>
+              <div class="toolbar-actions">
+                <label class="toolbar-field">
+                  <span>Buscar</span>
+                  <input type="search" id="requestSearch" placeholder="Nombre, teléfono, pueblo o servicio" />
+                </label>
+                <label class="toolbar-field">
+                  <span>Estado</span>
+                  <select id="requestStatusFilter"></select>
+                </label>
+                <label class="toolbar-field">
+                  <span>Servicio</span>
+                  <select id="requestServiceFilter"></select>
+                </label>
+                <button type="button" class="btn btn-ghost btn-toolbar" id="resetRequestFiltersBtn">Limpiar filtros</button>
+                <button type="button" class="btn btn-primary btn-toolbar" id="exportRequestsBtn">Exportar JSON</button>
+              </div>
+            </div>
+
+            <div class="request-summary-row" id="requestSummaryRow"></div>
+
+            <div class="table-wrap" id="requestsTableWrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Cliente</th>
+                    <th>Teléfono</th>
+                    <th>Pueblo</th>
+                    <th>Servicio</th>
+                    <th>Condición</th>
+                    <th>Fecha preferida</th>
+                    <th>Hora preferida</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="requestsTableBody"></tbody>
+              </table>
+            </div>
+
+            <div class="empty-state hidden" id="requestsEmptyState">
+              <div class="empty-icon">⌁</div>
+              <h4>No hay solicitudes registradas todavía.</h4>
+              <p>Agrega una nueva solicitud para comenzar a organizar el flujo de trabajo.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-calendario">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Agenda</p>
+                <h3>Calendario interno</h3>
+              </div>
+              <div class="toolbar-actions">
+                <label class="toolbar-field">
+                  <span>Fecha</span>
+                  <input type="date" id="calendarDateFilter" />
+                </label>
+                <label class="toolbar-field">
+                  <span>Estado</span>
+                  <select id="calendarStatusFilter"></select>
+                </label>
+              </div>
+            </div>
+            <div class="calendar-shell">
+              <div class="calendar-panel">
+                <div class="calendar-monthbar">
+                  <button type="button" class="action-btn" id="calendarPrevMonthBtn">Mes anterior</button>
+                  <strong id="calendarMonthLabel">Mes actual</strong>
+                  <button type="button" class="action-btn" id="calendarNextMonthBtn">Mes siguiente</button>
+                </div>
+                <div class="calendar-weekdays">
+                  <span>Dom</span>
+                  <span>Lun</span>
+                  <span>Mar</span>
+                  <span>Mié</span>
+                  <span>Jue</span>
+                  <span>Vie</span>
+                  <span>Sáb</span>
+                </div>
+                <div class="calendar-grid" id="calendarGrid"></div>
+              </div>
+              <aside class="calendar-agenda glass-card">
+                <div class="calendar-agenda-head">
+                  <div>
+                    <span class="eyebrow">Solicitudes</span>
+                    <strong id="calendarSelectedDateLabel">Mes completo</strong>
+                  </div>
+                  <button type="button" class="action-btn" id="calendarTodayBtn">Hoy</button>
+                  <button type="button" class="action-btn" id="clearCalendarDateBtn">Ver mes</button>
+                </div>
+                <div class="calendar-list" id="calendarList"></div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-servicios">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Catálogo</p>
+                <h3>Servicios</h3>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" class="btn btn-primary" id="addServiceBtn">Agregar servicio</button>
+              </div>
+            </div>
+            <div class="service-card-grid" id="servicesGrid"></div>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-antes-despues">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Portafolio</p>
+                <h3>Antes y Después</h3>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" class="btn btn-primary" id="addShowcaseBtn">Agregar trabajo</button>
+              </div>
+            </div>
+            <div class="showcase-grid" id="showcaseGrid"></div>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-testimonios">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Opiniones</p>
+                <h3>Testimonios</h3>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" class="btn btn-primary" id="addTestimonialBtn">Agregar testimonio</button>
+              </div>
+            </div>
+            <div class="testimonial-admin-grid" id="testimonialsGrid"></div>
+          </div>
+        </section>
+
+        <section class="panel-section" id="section-configuracion">
+          <div class="panel-card glass-card">
+            <div class="section-toolbar">
+              <div>
+                <p class="eyebrow">Ajustes</p>
+                <h3>Configuración de empresa</h3>
+              </div>
+            </div>
+
+            <form id="settingsForm" class="settings-form" novalidate>
+              <div class="settings-grid">
+                <label>
+                  Nombre de empresa
+                  <input type="text" name="companyName" id="companyName" />
+                </label>
+                <label>
+                  Teléfono
+                  <input type="tel" name="phone" id="companyPhone" />
+                </label>
+                <label>
+                  WhatsApp
+                  <input type="text" name="whatsapp" id="companyWhatsapp" />
+                </label>
+                <label>
+                  Ubicación
+                  <input type="text" name="location" id="companyLocation" />
+                </label>
+                <label>
+                  Horario
+                  <input type="text" name="schedule" id="companySchedule" />
+                </label>
+                <label>
+                  Hero principal
+                  <input type="text" name="heroText" id="companyHeroText" />
+                </label>
+              </div>
+
+              <label>
+                Mensaje automático de WhatsApp
+                <textarea name="autoMessage" id="companyAutoMessage" rows="4"></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-ghost" id="resetDemoBtn">Restaurar datos de ejemplo</button>
+                <button type="submit" class="btn btn-primary">Guardar configuración</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-layer hidden" id="modalLayer">
+      <div class="modal-backdrop" data-close-modal="true"></div>
+      <div class="modal-card glass-card" id="modalCard">
+        <div class="modal-head">
+          <div>
+            <p class="eyebrow" id="modalEyebrow">Detalle</p>
+            <h3 id="modalTitle">Modal</h3>
+          </div>
+          <button type="button" class="icon-btn icon-btn--dark" id="closeModalBtn" aria-label="Cerrar modal">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <div class="toast-stack" id="toastStack"></div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

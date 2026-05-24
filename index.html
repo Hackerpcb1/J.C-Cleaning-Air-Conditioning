@@ -1,0 +1,613 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="J.C Cleaning & Air Conditioning — Limpieza profunda de interiores para autos, muebles residenciales y mantenimiento de consolas de aire acondicionado en Puerto Rico." />
+  <title>J.C Cleaning & Air Conditioning | Puerto Rico</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-jc">J.C</span>
+        <span class="logo-sub">Cleaning & Air Conditioning</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#diagnostico" class="nav-link">Diagnóstico</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a href="#cotizar" class="btn-header">Cotizar ahora</a>
+        <div class="nav-more">
+          <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-label="Más opciones">
+            Más
+          </button>
+          <div class="nav-more-menu hidden" id="navMoreMenu">
+            <a href="#antes-despues" class="nav-more-link">Antes y Después</a>
+            <a href="#proceso" class="nav-more-link">Proceso</a>
+            <a href="admin.html" class="nav-more-link">Panel admin</a>
+            <button type="button" class="nav-more-link nav-theme-toggle" id="themeToggleBtn">Modo oscuro</button>
+          </div>
+        </div>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content animate-in">
+      <div class="hero-badge">✦ Servicio Profesional en Puerto Rico</div>
+      <h1 class="hero-title">Limpieza profunda <br><span class="gradient-text">y mantenimiento</span><br>profesional</h1>
+      <p class="hero-subtitle">Servicios para interiores de autos, muebles residenciales y consolas de aire acondicionado en Puerto Rico.</p>
+      <div class="hero-actions">
+        <a href="#cotizar" class="btn-primary">Solicitar cotización</a>
+        <a href="https://wa.me/19394290320?text=Hola,%20estoy%20interesado%20en%20un%20servicio%20de%20J.C%20Cleaning%20%26%20Air%20Conditioning." target="_blank" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir por WhatsApp
+        </a>
+      </div>
+      <div class="hero-pills">
+        <div class="pill">🚗 Autos</div>
+        <div class="pill">🛋️ Muebles</div>
+        <div class="pill">❄️ A/C</div>
+        <div class="pill">📅 Por cita</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero-highlights">
+    <div class="container">
+      <div class="hero-highlights-track reveal">
+        <article class="hero-highlight-card glass-card">
+          <span class="hero-highlight-kicker">Servicio cuidado al detalle</span>
+          <h2 class="hero-highlight-title">Resultados limpios, frescos y profesionales</h2>
+          <p class="hero-highlight-text">Atención puntual para autos, muebles y consolas de A/C en Puerto Rico.</p>
+        </article>
+        <article class="hero-highlight-stat glass-card">
+          <span class="hero-highlight-number">Puerto Rico</span>
+          <span class="hero-highlight-label">Cobertura</span>
+        </article>
+        <article class="hero-highlight-stat glass-card">
+          <span class="hero-highlight-number">3</span>
+          <span class="hero-highlight-label">Servicios principales</span>
+        </article>
+        <article class="hero-highlight-stat glass-card">
+          <span class="hero-highlight-number">100%</span>
+          <span class="hero-highlight-label">Enfoque y dedicación</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section servicios" id="servicios">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Nuestros Servicios</div>
+        <h2 class="section-title">Soluciones de limpieza <span class="gradient-text">profesional</span></h2>
+        <p class="section-subtitle">Cada servicio es realizado con atención al detalle, productos de calidad y compromiso con los resultados.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">🚗</div>
+          <div class="service-badge">Interior de autos</div>
+          <h3>Limpieza de interiores para autos</h3>
+          <p>Limpieza detallada del interior del vehículo, incluyendo asientos, alfombras, paneles, puertas y áreas difíciles.</p>
+          <ul class="service-benefits">
+            <li>✦ Eliminación de malos olores</li>
+            <li>✦ Limpieza de asientos y tapicería</li>
+            <li>✦ Alfombras y pisos detallados</li>
+            <li>✦ Paneles y tablero tratados</li>
+          </ul>
+          <a href="https://wa.me/19394290320?text=Hola,%20me%20interesa%20la%20limpieza%20de%20interior%20de%20autos." target="_blank" class="btn-service">Solicitar este servicio</a>
+        </div>
+
+        <div class="service-card service-card--featured reveal" data-delay="100">
+          <div class="service-badge-top">⭐ Más solicitado</div>
+          <div class="service-icon">🛋️</div>
+          <div class="service-badge">Muebles residenciales</div>
+          <h3>Limpieza de muebles residenciales</h3>
+          <p>Limpieza profunda para sofás, sillas, butacas y muebles del hogar, mejorando la higiene, frescura y apariencia.</p>
+          <ul class="service-benefits">
+            <li>✦ Sofás y sillones restaurados</li>
+            <li>✦ Eliminación de manchas</li>
+            <li>✦ Desinfección profunda</li>
+            <li>✦ Frescura duradera</li>
+          </ul>
+          <a href="https://wa.me/19394290320?text=Hola,%20me%20interesa%20la%20limpieza%20de%20muebles%20residenciales." target="_blank" class="btn-service">Solicitar este servicio</a>
+        </div>
+
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">❄️</div>
+          <div class="service-badge">Aire acondicionado</div>
+          <h3>Mantenimiento de consolas de A/C</h3>
+          <p>Limpieza y mantenimiento de consolas de aire acondicionado para mejorar el rendimiento, reducir malos olores y mantener un ambiente más limpio.</p>
+          <ul class="service-benefits">
+            <li>✦ Mejor rendimiento del equipo</li>
+            <li>✦ Eliminación de bacterias</li>
+            <li>✦ Reducción de malos olores</li>
+            <li>✦ Aire más limpio y saludable</li>
+          </ul>
+          <a href="https://wa.me/19394290320?text=Hola,%20me%20interesa%20el%20mantenimiento%20de%20consolas%20de%20aire%20acondicionado." target="_blank" class="btn-service">Solicitar este servicio</a>
+        </div>
+
+      </div>
+      <div class="services-note reveal">
+        <span class="note-icon">ℹ️</span>
+        <p>El precio final depende del tamaño, condición y tipo de servicio solicitado. Contáctanos para una cotización personalizada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIAGNÓSTICO ===== -->
+  <section class="section diagnostico" id="diagnostico">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Herramienta gratuita</div>
+        <h2 class="section-title">Diagnóstico <span class="gradient-text">rápido</span></h2>
+        <p class="section-subtitle">Responde 3 preguntas y te preparamos un mensaje personalizado para enviarlo directo a WhatsApp.</p>
+      </div>
+
+      <div class="diag-wrapper reveal">
+        <div class="diag-card glass-card">
+          <div class="diag-step" id="step-1">
+            <div class="diag-step-label">Paso 1 de 3</div>
+            <div class="diag-progress"><div class="diag-bar" style="width:33%"></div></div>
+            <h3 class="diag-question">¿Qué necesitas limpiar?</h3>
+            <div class="diag-options" data-group="servicio">
+              <button class="diag-option" data-value="Interior de auto">🚗 Interior de auto</button>
+              <button class="diag-option" data-value="Mueble residencial">🛋️ Mueble residencial</button>
+              <button class="diag-option" data-value="Consola de aire acondicionado">❄️ Consola de A/C</button>
+            </div>
+          </div>
+
+          <div class="diag-step hidden" id="step-2">
+            <div class="diag-step-label">Paso 2 de 3</div>
+            <div class="diag-progress"><div class="diag-bar" style="width:66%"></div></div>
+            <h3 class="diag-question">¿Qué condición tiene?</h3>
+            <div class="diag-options" data-group="condicion">
+              <button class="diag-option" data-value="Leve">🟢 Leve</button>
+              <button class="diag-option" data-value="Moderada">🟡 Moderada</button>
+              <button class="diag-option" data-value="Fuerte">🔴 Fuerte</button>
+            </div>
+          </div>
+
+          <div class="diag-step hidden" id="step-3">
+            <div class="diag-step-label">Paso 3 de 3</div>
+            <div class="diag-progress"><div class="diag-bar" style="width:100%"></div></div>
+            <h3 class="diag-question">¿Cuándo necesitas el servicio?</h3>
+            <div class="diag-options" data-group="urgencia">
+              <button class="diag-option" data-value="Esta semana">📅 Esta semana</button>
+              <button class="diag-option" data-value="Lo antes posible">⚡ Lo antes posible</button>
+              <button class="diag-option" data-value="Solo estoy cotizando">💬 Solo estoy cotizando</button>
+            </div>
+          </div>
+
+          <div class="diag-result hidden" id="diag-result">
+            <div class="result-icon">✅</div>
+            <h3>¡Diagnóstico completado!</h3>
+            <p id="result-text"></p>
+            <div class="result-summary" id="result-summary"></div>
+            <a href="#" class="btn-whatsapp" id="diag-whatsapp-btn" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Enviar diagnóstico por WhatsApp
+            </a>
+            <button class="btn-outline" id="diag-reset">Hacer otro diagnóstico</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO DE COTIZACIÓN ===== -->
+  <section class="section cotizar" id="cotizar">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Cotización gratis</div>
+        <h2 class="section-title">Solicita tu <span class="gradient-text">cotización</span></h2>
+        <p class="section-subtitle">Completa el formulario y preparamos tu mensaje para enviarlo directo por WhatsApp.</p>
+      </div>
+
+      <div class="form-wrapper reveal">
+        <form class="quote-form glass-card" id="quoteForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+              <span class="form-error" id="nombre-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="787-000-0000" required />
+              <span class="form-error" id="telefono-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="pueblo">Pueblo *</label>
+              <input type="text" id="pueblo" name="pueblo" placeholder="Tu pueblo" required />
+              <span class="form-error" id="pueblo-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio deseado *</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="Limpieza de interior de auto">Limpieza de interior de auto</option>
+                <option value="Limpieza de muebles residenciales">Limpieza de muebles residenciales</option>
+                <option value="Mantenimiento de consola de A/C">Mantenimiento de consola de A/C</option>
+              </select>
+              <span class="form-error" id="servicio-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="condicion">Condición del área *</label>
+              <select id="condicion" name="condicion" required>
+                <option value="">Selecciona condición</option>
+                <option value="Leve">Leve</option>
+                <option value="Moderada">Moderada</option>
+                <option value="Fuerte">Fuerte</option>
+              </select>
+              <span class="form-error" id="condicion-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="fecha">Fecha preferida</label>
+              <input type="date" id="fecha" name="fecha" />
+            </div>
+            <div class="form-group">
+              <label for="hora">Hora preferida</label>
+              <input type="time" id="hora" name="hora" />
+            </div>
+            <div class="form-group form-group--full">
+              <label for="referenciaImagen">Imagen de referencia</label>
+              <input type="file" id="referenciaImagen" name="referenciaImagen" accept="image/*" />
+              <small class="form-hint">Puedes subir una foto del área para que la cotización sea más precisa.</small>
+              <div class="quote-image-preview hidden" id="quoteImagePreviewWrap">
+                <img id="quoteImagePreview" alt="Vista previa de la imagen subida por el cliente" />
+                <span class="quote-image-name" id="quoteImageName"></span>
+              </div>
+            </div>
+            <div class="form-group form-group--full">
+              <label for="comentarios">Comentarios adicionales</label>
+              <textarea id="comentarios" name="comentarios" placeholder="Describe cualquier detalle relevante sobre el servicio que necesitas..." rows="4"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary btn-submit">Preparar cotización</button>
+        </form>
+
+        <div class="form-success hidden glass-card" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>¡Solicitud preparada!</h3>
+          <p>Tu solicitud fue preparada correctamente. Puedes enviarla por WhatsApp para confirmar disponibilidad.</p>
+          <a href="#" id="formWhatsappBtn" class="btn-whatsapp" target="_blank">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Continuar en WhatsApp
+          </a>
+          <button class="btn-outline" id="resetForm">Nueva cotización</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANTES Y DESPUÉS ===== -->
+  <section class="section antes-despues" id="antes-despues">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Resultados reales</div>
+        <h2 class="section-title">Antes y <span class="gradient-text">después</span></h2>
+        <p class="section-subtitle">Transformaciones visuales de nuestros trabajos más recientes.</p>
+      </div>
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="auto">Autos</button>
+        <button class="filter-btn" data-filter="mueble">Muebles</button>
+        <button class="filter-btn" data-filter="ac">A/C</button>
+      </div>
+      <div class="gallery-grid" id="gallery">
+
+        <div class="gallery-item reveal" data-category="auto">
+          <div class="gallery-card">
+            <div class="gallery-before">
+              <div class="placeholder-img placeholder-before">
+                <span class="placeholder-icon">🚗</span>
+                <span class="placeholder-label">Antes</span>
+              </div>
+            </div>
+            <div class="gallery-divider"><span>↔</span></div>
+            <div class="gallery-after">
+              <div class="placeholder-img placeholder-after">
+                <span class="placeholder-icon">✨</span>
+                <span class="placeholder-label">Después</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Interior de auto</span>
+            <p>Limpieza profunda de tapicería, alfombras y paneles con resultados visibles.</p>
+            <span class="gallery-badge">✓ Completado</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="mueble" data-delay="100">
+          <div class="gallery-card">
+            <div class="gallery-before">
+              <div class="placeholder-img placeholder-before">
+                <span class="placeholder-icon">🛋️</span>
+                <span class="placeholder-label">Antes</span>
+              </div>
+            </div>
+            <div class="gallery-divider"><span>↔</span></div>
+            <div class="gallery-after">
+              <div class="placeholder-img placeholder-after">
+                <span class="placeholder-icon">✨</span>
+                <span class="placeholder-label">Después</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Mueble residencial</span>
+            <p>Sofá restaurado con limpieza profunda y eliminación de manchas difíciles.</p>
+            <span class="gallery-badge">✓ Completado</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="ac" data-delay="200">
+          <div class="gallery-card">
+            <div class="gallery-before">
+              <div class="placeholder-img placeholder-before">
+                <span class="placeholder-icon">❄️</span>
+                <span class="placeholder-label">Antes</span>
+              </div>
+            </div>
+            <div class="gallery-divider"><span>↔</span></div>
+            <div class="gallery-after">
+              <div class="placeholder-img placeholder-after">
+                <span class="placeholder-icon">✨</span>
+                <span class="placeholder-label">Después</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Consola de A/C</span>
+            <p>Mantenimiento completo de la unidad, mejorando rendimiento y eliminando malos olores.</p>
+            <span class="gallery-badge">✓ Completado</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="section proceso" id="proceso">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Cómo trabajamos</div>
+        <h2 class="section-title">Nuestro <span class="gradient-text">proceso</span></h2>
+        <p class="section-subtitle">Desde que nos contactas hasta que terminamos el trabajo, así es como operamos.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-number">01</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-icon">📱</div>
+            <h3>Solicitas el servicio</h3>
+            <p>Nos contactas por WhatsApp o el formulario. Cuéntanos qué necesitas y la condición del área.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="100">
+          <div class="timeline-number">02</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-icon">🔍</div>
+            <h3>Evaluamos la información</h3>
+            <p>Revisamos los detalles, condición y tipo de servicio para preparar una cotización personalizada.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="200">
+          <div class="timeline-number">03</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-icon">📅</div>
+            <h3>Coordinamos fecha y hora</h3>
+            <p>Buscamos el mejor momento disponible para ambos y confirmamos la cita por WhatsApp.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="300">
+          <div class="timeline-number">04</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-icon">⭐</div>
+            <h3>Realizamos el trabajo</h3>
+            <p>Llegamos a tiempo, trabajamos con cuidado y te entregamos resultados profesionales visibles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFICIOS ===== -->
+  <section class="section beneficios">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">¿Por qué elegirnos?</div>
+        <h2 class="section-title">Beneficios de trabajar <span class="gradient-text">con nosotros</span></h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item reveal"><span class="benefit-icon">💬</span><div><h4>Atención directa por WhatsApp</h4><p>Comunicación rápida y directa sin intermediarios.</p></div></div>
+        <div class="benefit-item reveal" data-delay="50"><span class="benefit-icon">📅</span><div><h4>Servicio por cita</h4><p>Planificamos tu servicio para mayor comodidad.</p></div></div>
+        <div class="benefit-item reveal" data-delay="100"><span class="benefit-icon">🔬</span><div><h4>Limpieza detallada</h4><p>Cada rincón tratado con el cuidado que merece.</p></div></div>
+        <div class="benefit-item reveal" data-delay="150"><span class="benefit-icon">👀</span><div><h4>Resultados visibles</h4><p>Transformaciones notables desde el primer servicio.</p></div></div>
+        <div class="benefit-item reveal" data-delay="200"><span class="benefit-icon">🗂️</span><div><h4>Trabajo organizado</h4><p>Proceso claro, sin sorpresas ni confusiones.</p></div></div>
+        <div class="benefit-item reveal" data-delay="250"><span class="benefit-icon">🇵🇷</span><div><h4>Servicio en Puerto Rico</h4><p>Operamos a lo largo de toda la isla.</p></div></div>
+        <div class="benefit-item reveal" data-delay="300"><span class="benefit-icon">🏡</span><div><h4>Autos, hogares y A/C</h4><p>Tres servicios esenciales en un solo lugar.</p></div></div>
+        <div class="benefit-item reveal" data-delay="350"><span class="benefit-icon">📞</span><div><h4>Comunicación clara</h4><p>Te mantenemos informado en cada paso del proceso.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="section testimonios">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Lo que dicen</div>
+        <h2 class="section-title">Clientes <span class="gradient-text">satisfechos</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Excelente servicio, dejaron el interior de mi carro como nuevo. Se nota que trabajan con detalle y cuidado."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">C</div>
+            <div><strong>Carlos M.</strong><span>Interior de auto</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal" data-delay="100">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Muy responsables y profesionales. El sofá quedó limpio y con buen olor. Definitivamente los volvería a llamar."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div><strong>María R.</strong><span>Mueble residencial</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal" data-delay="200">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"La consola del aire quedó mucho mejor y sin mal olor. El proceso fue rápido y sin complicaciones."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div><strong>José L.</strong><span>Consola de A/C</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PREGUNTAS FRECUENTES ===== -->
+  <section class="section faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">FAQ</div>
+        <h2 class="section-title">Preguntas <span class="gradient-text">frecuentes</span></h2>
+      </div>
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <button class="faq-question">¿El precio es fijo?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>No. El precio varía según el tamaño, condición y tipo de servicio solicitado. Siempre evaluamos los detalles antes de dar una cotización personalizada.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">¿Puedo enviar fotos antes de cotizar?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>¡Sí! De hecho, es muy recomendable. Envíanos fotos por WhatsApp para que podamos evaluar la condición y darte una cotización más precisa.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">¿Trabajan por cita?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Sí, todos nuestros servicios son por cita previa. Esto nos permite planificar y darte la atención que mereces sin interrupciones.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">¿Dan servicio a domicilio?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Sí, ofrecemos servicio a domicilio en Puerto Rico. Coordina con nosotros tu dirección y horario disponible.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">¿Qué incluye la limpieza de interiores de autos?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Incluye limpieza de asientos, alfombras, paneles, puertas, tablero, eliminación de malos olores y limpieza general del interior completo del vehículo.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">¿Qué incluye el mantenimiento de consolas de A/C?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Incluye limpieza de filtros, desinfección de la unidad, eliminación de bacterias y hongos, mejora del rendimiento y eliminación de malos olores para un aire más saludable.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Contáctanos</div>
+        <h2 class="section-title">¿Listo para un trabajo <span class="gradient-text">profesional?</span></h2>
+        <p class="section-subtitle">Comunícate con nosotros hoy y coordinamos tu servicio.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-phone glass-card">
+            <div class="phone-label">Llámanos o escríbenos</div>
+            <a href="tel:9394290320" class="phone-number">939-429-0320</a>
+            <div class="contact-location">📍 Puerto Rico</div>
+            <a href="https://wa.me/19394290320?text=Hola,%20estoy%20interesado%20en%20un%20servicio%20de%20J.C%20Cleaning%20%26%20Air%20Conditioning." target="_blank" class="btn-whatsapp btn-whatsapp-lg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Escribir por WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-mini reveal" data-delay="100">
+          <form class="mini-form glass-card" id="miniForm" novalidate>
+            <h3>Mensaje rápido</h3>
+            <input type="text" id="mini-nombre" placeholder="Tu nombre *" required />
+            <input type="tel" id="mini-telefono" placeholder="Tu teléfono *" required />
+            <textarea id="mini-mensaje" placeholder="¿En qué podemos ayudarte?" rows="3"></textarea>
+            <button type="submit" class="btn-primary">Enviar por WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-jc">J.C</span>
+            <span class="logo-sub">Cleaning & Air Conditioning</span>
+          </div>
+          <p>Servicio profesional de limpieza y mantenimiento en Puerto Rico. Calidad, dedicación y resultados visibles.</p>
+          <a href="tel:9394290320" class="footer-phone">939-429-0320</a>
+        </div>
+        <div class="footer-services">
+          <h4>Servicios</h4>
+          <ul>
+            <li>Limpieza de interiores para autos</li>
+            <li>Limpieza de muebles residenciales</li>
+            <li>Mantenimiento de consolas de A/C</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>📍 Puerto Rico</p>
+          <p>📞 939-429-0320</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> J.C Cleaning & Air Conditioning. Puerto Rico. Todos los derechos reservados.</p>
+        <button class="back-to-top" id="backToTop">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOTANTE ===== -->
+  <a href="https://wa.me/19394290320?text=Hola,%20estoy%20interesado%20en%20un%20servicio%20de%20J.C%20Cleaning%20%26%20Air%20Conditioning." target="_blank" class="whatsapp-fab" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="fab-tooltip">¡Escríbenos!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
