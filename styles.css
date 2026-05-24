@@ -2057,6 +2057,13 @@ html.js-ready .animate-in-delay {
     padding: 112px 0 56px;
   }
 
+  .hero-title {
+    font-size: clamp(2.35rem, 11vw, 3.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.06em;
+    text-wrap: balance;
+  }
+
   .hero-content,
   .hero-highlights-track,
   .hero-highlight-card,
@@ -2164,7 +2171,9 @@ html.js-ready .animate-in-delay {
   }
 
   .hero-title {
-    letter-spacing: -0.075em;
+    font-size: clamp(2.05rem, 10.5vw, 2.8rem);
+    line-height: 1.04;
+    letter-spacing: -0.05em;
   }
 
   .hero-content {
